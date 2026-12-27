@@ -28,6 +28,7 @@ Now give the address to the people who should comment.
 ## Good to know
 
 - Works with websites that consist of finished files. Websites that are put together on a server, such as WordPress, don't work yet.
+- Pictures of older versions are taken by a browser at Cloudflare. Fonts your website brings along look the same there. Fonts that are only installed on your computer, such as Georgia, can be replaced by a similar one.
 - Limits: 1 GB and 20,000 files for the website, 100 MB for one file.
 - On Cloudflare's free plan nothing is billed. If one of its limits is used up, things stop working until it starts over.
 - To find out about new versions, your installation reads a [public list](release.json) when you open the settings. It sends nothing about your website or the people on it.

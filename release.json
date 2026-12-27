@@ -1,11 +1,13 @@
 {
- "version": "0.1.2",
+ "version": "0.1.3",
  "news": {
   "en": [
-   "Page pictures work now, so older comments show what the page looked like back then. They were missing in every installation made with the install button"
+   "After an upload, Comment Loupe looks for changed areas right away and shows them sooner",
+   "While it's still checking, a comment says so"
   ],
   "de": [
-   "Die Bilder der Seiten funktionieren jetzt, sodass ältere Kommentare zeigen, wie die Seite damals aussah. In allen Installationen mit dem Installationsknopf haben sie gefehlt"
+   "Nach dem Hochladen sucht Comment Loupe sofort nach geänderten Bereichen und zeigt sie früher",
+   "Solange noch geprüft wird, steht das beim Kommentar"
   ]
  }
 }
