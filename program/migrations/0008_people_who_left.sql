@@ -1,0 +1,1 @@
+ALTER TABLE people ADD COLUMN left_at TEXT;

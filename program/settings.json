@@ -1,0 +1,94 @@
+{
+ "main": "worker/worker.js",
+ "compatibility_date": "2026-12-23",
+ "compatibility_flags": [
+  "nodejs_compat"
+ ],
+ "workers_dev": true,
+ "preview_urls": false,
+ "browser": {
+  "binding": "BROWSER"
+ },
+ "ratelimits": [
+  {
+   "name": "TRIES",
+   "namespace_id": "4109",
+   "simple": {
+    "limit": 10,
+    "period": 60
+   }
+  }
+ ],
+ "durable_objects": {
+  "bindings": [
+   {
+    "name": "CAMERA",
+    "class_name": "Camera"
+   },
+   {
+    "name": "NOTIFIER",
+    "class_name": "Notifier"
+   },
+   {
+    "name": "DIRECTORY",
+    "class_name": "Directory"
+   },
+   {
+    "name": "WEBSITE",
+    "class_name": "Website"
+   }
+  ]
+ },
+ "migrations": [
+  {
+   "tag": "v1",
+   "new_sqlite_classes": [
+    "Camera"
+   ]
+  },
+  {
+   "tag": "v2",
+   "new_sqlite_classes": [
+    "Notifier"
+   ]
+  },
+  {
+   "tag": "v3",
+   "new_sqlite_classes": [
+    "Directory"
+   ]
+  },
+  {
+   "tag": "v4",
+   "new_sqlite_classes": [
+    "Website"
+   ]
+  }
+ ],
+ "version_metadata": {
+  "binding": "DEPLOYED"
+ },
+ "vars": {
+  "WEBSITE_FROM": "upload",
+  "UPDATES_FROM": "https://raw.githubusercontent.com/jeffreylkarl/comment-loupe-install/main/release.json",
+  "UPDATE_HOOKS": "https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/",
+  "SLACK_API": "https://slack.com/api",
+  "SLACK_BURST_MINUTES": "10",
+  "GOOGLE_LOGIN": "https://accounts.google.com/o/oauth2/v2/auth",
+  "GOOGLE_TOKENS": "https://oauth2.googleapis.com",
+  "GMAIL_API": "https://gmail.googleapis.com",
+  "EMAIL_BURST_MINUTES": "30",
+  "SLACK_PEOPLE_HOURS": "24",
+  "LOGIN": "any",
+  "START_PAGE": "/",
+  "SITE_VERSION": ""
+ },
+ "observability": {
+  "enabled": true,
+  "traces": {
+   "enabled": true
+  }
+ },
+ "no_bundle": true,
+ "keep_vars": true
+}

@@ -1,0 +1,28 @@
+{
+  "name": "comment-loupe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node fetch-newest.mjs",
+    "deploy": "node program/deploy.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "OWNER": {
+        "description": "**Your email address.** You're the owner: you put the website online and hear about every comment. Use the address you'll sign in with."
+      },
+      "SITE_NAME": {
+        "description": "**The name of your website**, the way people should see it in messages, for example `Fern & Fold`."
+      },
+      "DB": {
+        "description": "The database for the comments."
+      },
+      "SHOTS": {
+        "description": "The storage for page pictures. They show later what a page looked like when a comment was written."
+      }
+    }
+  }
+}

@@ -1,0 +1,2 @@
+ALTER TABLE comments ADD COLUMN reply_to TEXT;
+ALTER TABLE comments ADD COLUMN marks TEXT NOT NULL DEFAULT '[]';

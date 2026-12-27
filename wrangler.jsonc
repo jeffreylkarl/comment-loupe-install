@@ -1,0 +1,12 @@
+{
+  // What belongs to this one installation. Everything else comes with the program (program/settings.json), so that an
+  // update can change it. Zeros: not created yet.
+  "name": "comment-loupe",
+  "main": "program/worker/worker.js",
+  "compatibility_date": "2026-12-23",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "d1_databases": [{ "binding": "DB", "database_name": "comment-loupe", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "program/migrations" }],
+  "kv_namespaces": [{ "binding": "SHOTS", "id": "00000000000000000000000000000000" }]
+}

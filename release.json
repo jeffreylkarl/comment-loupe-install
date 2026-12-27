@@ -1,0 +1,11 @@
+{
+ "version": "0.1.0",
+ "news": {
+  "en": [
+   "The first version with the install button"
+  ],
+  "de": [
+   "Die erste Version mit dem Installationsknopf"
+  ]
+ }
+}
