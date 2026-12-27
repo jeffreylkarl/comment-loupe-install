@@ -1,17 +1,11 @@
 {
- "version": "0.1.1",
+ "version": "0.1.2",
  "news": {
   "en": [
-   "Editing the comment that opened a thread now also lets you change its area",
-   "A page that's gone says so and still shows the comments left there, instead of just \"Not found\"",
-   "If you choose the folder above the website by mistake, the upload asks which one you mean",
-   "Clearer steps for switching on the sign-in and letting in single people"
+   "Page pictures work now, so older comments show what the page looked like back then. They were missing in every installation made with the install button"
   ],
   "de": [
-   "Wer den ersten Kommentar eines Threads bearbeitet, kann jetzt auch seinen Bereich ändern",
-   "Eine Seite, die es nicht mehr gibt, sagt das und zeigt weiter die Kommentare dort, statt nur „Not found“",
-   "Wer aus Versehen den Ordner über der Website auswählt, wird gefragt, welcher gemeint ist",
-   "Klarere Schritte, um die Anmeldung einzuschalten und einzelne Personen hereinzulassen"
+   "Die Bilder der Seiten funktionieren jetzt, sodass ältere Kommentare zeigen, wie die Seite damals aussah. In allen Installationen mit dem Installationsknopf haben sie gefehlt"
   ]
  }
 }
