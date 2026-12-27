@@ -11,13 +11,26 @@ Comment Loupe never shows anything to someone who isn't signed in. You choose on
 
 ## Cloudflare's login
 
-1. At Cloudflare open *Workers & Pages*, your service, *Access*.
+1. At Cloudflare open *Workers & Pages*, your service, *Security* (in some accounts the tab is called *Access*).
 2. *Protect this Worker behind Access*, then *All traffic*.
-3. Choose who may come in. *Email domain* takes a domain such as `example.com`. For single addresses open *Manage in Zero Trust* afterwards and use a policy with *Include*, *Emails*.
+3. Under *Add policy*, choose who may come in. You can add several.
+   - *Cloudflare account*: the members of your Cloudflare account. If you're the only one, that's just you.
+   - *Email domain*: everyone with an address at a domain, such as `example.com`. Enter only what comes after the @, and never a public one such as `gmail.com`: that would let in everyone who has an address there.
+   - Single people: see [below](#single-people).
 4. *Apply Access*.
 5. Once per Cloudflare account: *Zero Trust*, *Integrations*, *Identity providers*, *Add new*, *One-time PIN*. Without it, only people with a Cloudflare account can sign in.
 
 Your own address has to be among them. It's the one you gave during the installation (`OWNER`).
+
+### Single people
+
+1. At Cloudflare open *Zero Trust*, *Access controls*, *Policies*, *Add a policy*.
+2. Name it after the website, for example "Fern & Fold guests". As *Selector* choose *Emails*, and as *Value* enter the addresses. Leave *Action* on *Allow*, and save.
+3. Go back to your service, *Security*, and add this policy next to the one for yourself. Until then it does nothing.
+
+Policies belong to your whole account and can be used for several websites. Whoever you add to one later gets into all of them, so make one for each website.
+
+They sign in with a code they get by email, for which *One-time PIN* has to be switched on (step 5 above). To try it yourself, open the address in a private window.
 
 ## A password and a link by email
 

@@ -11,9 +11,9 @@ It runs in **your own Cloudflare account**. The website, the comments and the pi
 You need the finished website as a folder on your computer, a free Cloudflare account and a free GitHub account. Cloudflare's free plan is enough.
 
 1. **Press the button.** Cloudflare connects to GitHub, because it keeps a small copy of this repository in your account and installs from there. If you can choose, give it access to selected repositories only.
-2. **Fill in two fields:** your email address, and the name of your website. Leave everything else the way it is and press *Create and deploy*. It takes about two minutes.
-3. **Open the new address.** It's closed for everyone, and says how to switch on the sign-in: at Cloudflare under *Workers & Pages*, your new service, *Access*, *Protect this Worker behind Access*, *All traffic*. There you also choose who may come in. [More about signing in](SIGN-IN.md)
-4. **Sign in with your email address and drop in the folder of your website.** That's the folder your website's build produces, often called `dist`, `out`, `build` or `public`. Comment Loupe then checks from outside that nobody gets in without signing in.
+2. **Fill in two fields:** your email address, and the name of your website. If you already have a GitHub repository called `comment-loupe`, change the project name. Leave everything else the way it is and press *Deploy*. It takes about two minutes.
+3. **Open the new address.** It's closed for everyone, and says how to switch on the sign-in: at Cloudflare under *Workers & Pages*, your new service, *Security* (or *Access*), *Protect this Worker behind Access*, *All traffic*. There you also choose who may come in. [More about signing in](SIGN-IN.md)
+4. **Sign in with your email address and drop in the folder of your website.** That's the folder your website's build produces, often called `dist`, `out`, `build` or `public`. The start page, `index.html`, is directly in it. Comment Loupe then checks from outside that nobody gets in without signing in.
 
 Now give the address to the people who should comment.
 
