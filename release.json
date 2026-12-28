@@ -1,11 +1,11 @@
 {
- "version": "0.1.5",
+ "version": "0.1.6",
  "news": {
   "en": [
-   "When there's a new version of Comment Loupe, you see \"Update available\" next to the comment buttons, without opening the settings. Only you as the owner see it"
+   "The button for drawing and changing text has its own icon instead of a pencil, and is called \"Markup\""
   ],
   "de": [
-   "Gibt es eine neue Version von Comment Loupe, siehst du „Update verfügbar“ neben den Kommentar-Knöpfen, ohne die Einstellungen zu öffnen. Das siehst nur du als verantwortliche Person"
+   "Der Knopf zum Zeichnen und Ändern von Text hat ein eigenes Symbol statt des Stifts und heißt „Markierungen“"
   ]
  }
 }
