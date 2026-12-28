@@ -1,13 +1,17 @@
 {
- "version": "0.1.7",
+ "version": "0.1.8",
  "news": {
   "en": [
-   "When a new version comes out, you as the owner get a message: in Slack first, and by email half an hour later if you haven't opened the settings by then. Without Slack, the email comes right away",
-   "You need Slack or email notifications set up for this. The first message comes with the next version"
+   "Switching the history lens on or off no longer moves the comment. It only glides aside when it would cover the old design",
+   "The button for the whole old page is now right at the corner of the old design",
+   "The whole old page has a frame around it, so you can see the history lens is still on. The button there takes you back to the comment",
+   "In long comment threads the history lens icon stays in view, so you can always switch the lens off"
   ],
   "de": [
-   "Kommt eine neue Version heraus, bekommst du als verantwortliche Person eine Nachricht: zuerst in Slack und eine halbe Stunde später per E-Mail, falls du die Einstellungen bis dahin nicht geöffnet hast. Ohne Slack kommt die E-Mail sofort",
-   "Dafür müssen Benachrichtigungen per Slack oder E-Mail eingerichtet sein. Die erste Nachricht kommt mit der nächsten Version"
+   "Der Kommentar bleibt stehen, wenn du den Rückblick ein- oder ausschaltest. Er gleitet nur zur Seite, wenn er das alte Design verdecken würde",
+   "Der Knopf für die ganze alte Seite sitzt jetzt direkt an der Ecke des alten Designs",
+   "Um die ganze alte Seite liegt ein Rahmen, damit du siehst, dass der Rückblick noch an ist. Der Knopf dort bringt dich zurück zum Kommentar",
+   "In langen Threads bleibt das Rückblick-Symbol sichtbar, damit du den Rückblick jederzeit ausschalten kannst"
   ]
  }
 }
