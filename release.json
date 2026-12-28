@@ -1,13 +1,11 @@
 {
- "version": "0.1.4",
+ "version": "0.1.5",
  "news": {
   "en": [
-   "On phones, the first tip no longer covers the box you write in",
-   "The writing box, open threads and the Done button keep clear of each other near the edges of the window"
+   "When there's a new version of Comment Loupe, you see \"Update available\" next to the comment buttons, without opening the settings. Only you as the owner see it"
   ],
   "de": [
-   "Auf dem Handy verdeckt der erste Tipp nicht mehr das Feld, in das du schreibst",
-   "Schreibfeld, offene Threads und der Fertig-Knopf kommen sich am Rand des Fensters nicht mehr in die Quere"
+   "Gibt es eine neue Version von Comment Loupe, siehst du „Update verfügbar“ neben den Kommentar-Knöpfen, ohne die Einstellungen zu öffnen. Das siehst nur du als verantwortliche Person"
   ]
  }
 }
