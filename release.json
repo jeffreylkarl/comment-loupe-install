@@ -1,13 +1,13 @@
 {
- "version": "0.1.3",
+ "version": "0.1.4",
  "news": {
   "en": [
-   "After an upload, Comment Loupe looks for changed areas right away and shows them sooner",
-   "While it's still checking, a comment says so"
+   "On phones, the first tip no longer covers the box you write in",
+   "The writing box, open threads and the Done button keep clear of each other near the edges of the window"
   ],
   "de": [
-   "Nach dem Hochladen sucht Comment Loupe sofort nach geänderten Bereichen und zeigt sie früher",
-   "Solange noch geprüft wird, steht das beim Kommentar"
+   "Auf dem Handy verdeckt der erste Tipp nicht mehr das Feld, in das du schreibst",
+   "Schreibfeld, offene Threads und der Fertig-Knopf kommen sich am Rand des Fensters nicht mehr in die Quere"
   ]
  }
 }
