@@ -1,11 +1,13 @@
 {
- "version": "0.1.6",
+ "version": "0.1.7",
  "news": {
   "en": [
-   "The button for drawing and changing text has its own icon instead of a pencil, and is called \"Markup\""
+   "When a new version comes out, you as the owner get a message: in Slack first, and by email half an hour later if you haven't opened the settings by then. Without Slack, the email comes right away",
+   "You need Slack or email notifications set up for this. The first message comes with the next version"
   ],
   "de": [
-   "Der Knopf zum Zeichnen und Ändern von Text hat ein eigenes Symbol statt des Stifts und heißt „Markierungen“"
+   "Kommt eine neue Version heraus, bekommst du als verantwortliche Person eine Nachricht: zuerst in Slack und eine halbe Stunde später per E-Mail, falls du die Einstellungen bis dahin nicht geöffnet hast. Ohne Slack kommt die E-Mail sofort",
+   "Dafür müssen Benachrichtigungen per Slack oder E-Mail eingerichtet sein. Die erste Nachricht kommt mit der nächsten Version"
   ]
  }
 }

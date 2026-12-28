@@ -18,7 +18,7 @@ Comment Loupe never shows anything to someone who isn't signed in. You choose on
    - *Email domain*: everyone with an address at a domain, such as `example.com`. Enter only what comes after the @, and never a public one such as `gmail.com`: that would let in everyone who has an address there.
    - Single people: see [below](#single-people).
 4. *Apply Access*.
-5. Once per Cloudflare account: *Zero Trust*, *Integrations*, *Identity providers*, *Add new*, *One-time PIN*. Without it, only people with a Cloudflare account can sign in.
+5. Once per Cloudflare account: *Zero Trust*, *Integrations*, *Identity providers*, *Add an identity provider*, *One-time PIN*. Without it, only people with a Cloudflare account can sign in.
 
 Your own address has to be among them. It's the one you gave during the installation (`OWNER`).
 

@@ -71,6 +71,7 @@
  "vars": {
   "WEBSITE_FROM": "upload",
   "UPDATES_FROM": "https://raw.githubusercontent.com/jeffreylkarl/comment-loupe-install/main/release.json",
+  "UPDATE_HOURS": "6",
   "UPDATE_HOOKS": "https://api.cloudflare.com/client/v4/workers/builds/deploy_hooks/",
   "SLACK_API": "https://slack.com/api",
   "SLACK_BURST_MINUTES": "10",

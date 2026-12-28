@@ -20,7 +20,7 @@ Now give the address to the people who should comment.
 ## Afterwards
 
 - **A new version of the website:** open the comment list, *Settings*, *Put a new version online*, and drop in the folder again. The comments stay.
-- **A new version of Comment Loupe:** *Update available* appears next to the comment buttons, for you as the owner only. It leads to *Settings*. Connect updates there once, the page shows how. After that it's one click.
+- **A new version of Comment Loupe:** *Update available* appears next to the comment buttons, for you as the owner only. If Slack or email is connected, you also get a message about it there. Both lead to *Settings*. Connect updates there once, the page shows how. After that it's one click.
 - **Messages about new comments** are optional: [by email](EMAIL.md) or [in Slack](SLACK.md).
 - **Wrong email address or name typed in?** At Cloudflare open your service, *Settings*, *Variables and Secrets*, and change `OWNER` or `SITE_NAME`.
 - **Remove it:** at Cloudflare delete the service, its database, its storage and the application under *Zero Trust*, *Access*. Then delete the repository in your GitHub account. All comments and the website in there are gone with it.
